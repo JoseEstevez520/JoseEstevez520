@@ -11,7 +11,7 @@ I love new projects, new ideas and **shipping fast**. Also into UI/UX and produc
 <p align="center">
   <b>Always happy to talk!</b>
   <br><br>
-  <a href="https://joseestevez.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-web-dark.svg"><img src="./assets/btn-web-light.svg" alt="Website"></picture></a>&nbsp;
+  <a href="https://joseestevez.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-web-dark.svg"><img src="./assets/btn-web-light.svg" alt="Website"></picture></a>&nbsp;
   <a href="https://x.com/JoseEstevez520"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg"><img src="./assets/btn-x-light.svg" alt="X"></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/jose-est%C3%A9vez-b9b761388"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><img src="./assets/btn-linkedin-light.svg" alt="LinkedIn"></picture></a>
 </p>
